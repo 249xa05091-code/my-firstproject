@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Web Design</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            min-width: 280px;
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+            background-color: lightblue;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* Mobile View */
+        @media screen and (max-width: 600px) {
+
+            body {
+                background-color: lightyellow;
+            }
+
+            .container {
+                background-color: lightpink;
+                width: 90%;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+        }
+
+        /* Desktop View */
+        @media screen and (min-width: 601px) {
+
+            body {
+                background-color: white;
+            }
+
+            .container {
+                background-color: lightblue;
+                max-width: 800px;
+            }
+
+            h2 {
+                font-size: 30px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Responsive Web Design</h2>
+
+        <p>
+            Welcome to CSS Responsive Design.
+        </p>
+
+        <p>
+            This webpage adjusts automatically
+            according to desktop and mobile screens.
+        </p>
+
+        <button>Click Me</button>
+
+    </div>
+
+</body>
+</html>
